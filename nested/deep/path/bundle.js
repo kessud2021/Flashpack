@@ -1,0 +1,2 @@
+(function(){var modules ={};var cache ={};function require(id){if(cache[id])return cache[id].exports;var m = cache[id] ={exports:{}};modules[id](require, m, m.exports);return m.exports;}modules[0] = function(require, module, exports){const result1 = add(5, 3);const result2 = multiply(4, 2);console.log("Add result:", result1);console.log("Multiply result:", result2);console.log("Greeting:", utils.greeting("Flashpack"));};require(0);})();
+//# sourceMappingURL=bundle.js.map
